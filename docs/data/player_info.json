@@ -10313,9 +10313,9 @@
     },
     "2646": {
         "primary_position": "LF",
-        "batting_type": "WC",
+        "batting_type": "SF",
         "pitching_type": "POS",
-        "handedness": "Right",
+        "handedness": "Left",
         "last_team": "PHI",
         "last_season": "S13"
     },
@@ -14703,6 +14703,12 @@
     },
     "3511": {
         "primary_position": "SS",
+        "batting_type": "BP",
+        "pitching_type": "POS",
+        "handedness": "Right"
+    },
+    "3512": {
+        "primary_position": "2B",
         "batting_type": "BP",
         "pitching_type": "POS",
         "handedness": "Right"
