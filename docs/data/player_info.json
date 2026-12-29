@@ -10814,8 +10814,8 @@
         "last_season": "S12"
     },
     "2738": {
-        "primary_position": "P",
-        "batting_type": "P",
+        "primary_position": "PH",
+        "batting_type": "SM",
         "pitching_type": "TT-S",
         "handedness": "Left",
         "last_team": "BOS",
@@ -12662,8 +12662,8 @@
         "last_season": "S13"
     },
     "3072": {
-        "primary_position": "PH",
-        "batting_type": "SM",
+        "primary_position": "P",
+        "batting_type": "P",
         "pitching_type": "TT-S",
         "handedness": "Right",
         "last_team": "BOS",
